@@ -15,4 +15,4 @@ upstreamLock:
     repo: https://github.com/jenkins-x/jx3-versions
     directory: /
     ref: master
-    commit: e4b8a9a8b441aee3989ee9dfdec60597de7e62db
+    commit: f6c72c7b9fae367b8e058f254128f780c5080ff3
