@@ -15,4 +15,4 @@ upstreamLock:
     repo: https://github.com/jenkins-x/jx3-pipeline-catalog
     directory: /environment/.lighthouse/jenkins-x
     ref: master
-    commit: 98b816261d22e4f2dcd7b83339e16621938b3a12
+    commit: 7b9dca9baf90e7542d22943997a2e4a4e559ae9f

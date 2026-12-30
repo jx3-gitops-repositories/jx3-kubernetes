@@ -3,6 +3,6 @@ kind: PipelineCatalog
 metadata: {}
 spec:
   repositories:
-  - gitRef: 0c72b9c6b844ef4e88838348b19868be0f81fe77
+  - gitRef: 2d349f2b674c2eb355b95a52903532068724de4e
     gitUrl: https://github.com/jenkins-x/jx3-pipeline-catalog
     label: JX3 Pipeline Catalog
